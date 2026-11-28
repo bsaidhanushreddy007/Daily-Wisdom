@@ -29,10 +29,10 @@ jobs:
           mv build.gradle.kts app/build.gradle.kts
           cp AndroidManifest.xml app/src/main/AndroidManifest.xml
           cp MainActivity.kt DailyWisdomWidget.kt Quote.kt app/src/main/java/com/dailywisdom/widget/
-          cp widget_card.xml widget_daily_wisdom.xml app/src/main/res/layout/
+          cp widget_daily_wisdom.xml app/src/main/res/layout/
           cp daily_wisdom_widget_info.xml app/src/main/res/xml/
           cp strings.xml app/src/main/res/values/
-          cp widget_refresh_bg.xml app/src/main/res/drawable/
+          cp widget_card.xml widget_refresh_bg.xml app/src/main/res/drawable/
           cat > build.gradle.kts <<'GRADLE_EOF'
           plugins {
               id("com.android.application") version "8.6.1" apply false
@@ -40,7 +40,8 @@ jobs:
           }
           GRADLE_EOF
           test -f app/src/main/AndroidManifest.xml
-          test -f app/build.gradle.kts
+          test -f app/src/main/res/drawable/widget_card.xml
+          test -f app/src/main/res/layout/widget_daily_wisdom.xml
 
       - name: Build debug APK
         run: gradle --no-daemon assembleDebug

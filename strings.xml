@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Daily Wisdom</string>
+    <string name="widget_description">A fresh offline quote every day.</string>
+</resources>

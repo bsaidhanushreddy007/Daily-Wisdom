@@ -3,34 +3,18 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="@drawable/widget_card"
+    android:background="@drawable/widget_glass"
     android:padding="16dp">
 
-    <LinearLayout
+    <TextView
+        android:id="@+id/widget_heading"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:gravity="center_vertical"
-        android:orientation="horizontal">
-        <TextView
-            android:id="@+id/widget_heading"
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:text="DAILY WISDOM"
-            android:textColor="#FF9AA8BC"
-            android:textSize="11sp"
-            android:fontFamily="sans"/>
-        <TextView
-            android:id="@+id/widget_refresh"
-            android:layout_width="30dp"
-            android:layout_height="30dp"
-            android:gravity="center"
-            android:background="@drawable/widget_refresh_bg"
-            android:text="↻"
-            android:textColor="#FFF3F5F8"
-            android:textSize="20sp"
-            android:contentDescription="Show another quote"/>
-    </LinearLayout>
+        android:text="DAILY WISDOM  /  YOUR DAILY EDGE"
+        android:textColor="#E6FFFFFF"
+        android:textSize="10sp"
+        android:letterSpacing="0.12"
+        android:fontFamily="sans-serif-medium" />
 
     <TextView
         android:id="@+id/widget_quote"
@@ -38,14 +22,18 @@
         android:layout_height="0dp"
         android:layout_weight="1"
         android:gravity="center_vertical"
-        android:text="A little wisdom for today."
-        android:textColor="#FFF3F5F8"
+        android:text="Your next chapter is built by what you do next."
+        android:textColor="#FFFFFFFF"
         android:textSize="16sp"
-        android:fontFamily="sans"
-        android:maxLines="3"
+        android:fontFamily="sans-serif-medium"
+        android:maxLines="5"
         android:ellipsize="end"
-        android:paddingTop="5dp"
-        android:paddingBottom="5dp"/>
+        android:shadowColor="#99000000"
+        android:shadowDx="0"
+        android:shadowDy="1"
+        android:shadowRadius="4"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp" />
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -57,17 +45,17 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:text="— Author"
-            android:textColor="#FFB0BBCB"
-            android:textSize="11sp"
+            android:text="— Daily Wisdom Original"
+            android:textColor="#D9FFFFFF"
+            android:textSize="10sp"
             android:maxLines="1"
-            android:ellipsize="end"/>
+            android:ellipsize="end" />
         <TextView
             android:id="@+id/widget_date"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="TODAY"
-            android:textColor="#FF718096"
-            android:textSize="9sp"/>
+            android:textColor="#C6FFFFFF"
+            android:textSize="9sp" />
     </LinearLayout>
 </LinearLayout>

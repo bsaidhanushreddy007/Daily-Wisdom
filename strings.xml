@@ -1,4 +1,4 @@
 <resources>
     <string name="app_name">Daily Wisdom</string>
-    <string name="widget_description">A fresh offline quote every day.</string>
+    <string name="widget_description">A cinematic daily motivation widget with an editable quote library.</string>
 </resources>

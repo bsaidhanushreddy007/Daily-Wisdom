@@ -63,7 +63,7 @@ class MainActivity : Activity() {
             val category = TextView(this).apply { text=quote.category.uppercase(); textSize=9f; letterSpacing=.12f; setTextColor(Color.rgb(105,196,255)) }
             val text = TextView(this).apply { this.text="“${quote.text}”"; textSize=15f; setTextColor(Color.WHITE); setPadding(0,dp(7),0,dp(8)) }
             val footer = LinearLayout(this).apply { orientation=LinearLayout.HORIZONTAL; gravity=Gravity.CENTER_VERTICAL }
-            val author = TextView(this).apply { text="— ${quote.author}"; textSize=10f; setTextColor(Color.rgb(165,180,201)); layoutParams=LinearLayout.LayoutParams(0,-2,1f) }
+            val author = TextView(this).apply { this.text="— ${quote.author}"; textSize=10f; setTextColor(Color.rgb(165,180,201)); layoutParams=LinearLayout.LayoutParams(0,-2,1f) }
             val edit = actionButton("EDIT") { editQuote(index) }.apply { setPadding(dp(10),dp(7),dp(10),dp(7)); textSize=10f }
             val delete = actionButton("DELETE") { confirmDelete(index) }.apply { setPadding(dp(10),dp(7),dp(10),dp(7)); textSize=10f; setBackgroundColor(Color.rgb(105,43,54)) }
             footer.addView(author); footer.addView(edit); footer.addView(delete, LinearLayout.LayoutParams(-2,-2).apply { leftMargin=dp(6) })
